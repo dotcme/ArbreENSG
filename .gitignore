@@ -7,3 +7,4 @@ dist/
 
 # Lien local du CLI Supabase (contient l'identifiant du projet)
 supabase/.temp/
+.vercel

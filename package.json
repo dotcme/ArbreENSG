@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "og": "node scripts/og/render.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.117.3",
